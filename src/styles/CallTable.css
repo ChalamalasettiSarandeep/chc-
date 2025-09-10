@@ -1,0 +1,102 @@
+.call-table-container {
+  width: 100%;
+  background-color: #1e1e1e;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.table-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  justify-content: space-between;
+}
+
+.tab {
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  gap: 50px;
+}
+
+.tab.active {
+  font-weight: bold;
+  border-bottom:5px solid #3498db;
+  background-color: gray;
+}
+
+.pickup-btn {
+  margin-left: auto;
+  background-color: #2a2a2a;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.lock-icon {
+  font-size: 20px;
+  color: white;
+}
+
+.call-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background-color: rgb(63, 61, 61);
+}
+.header-row{
+  background-color: rgb(95, 93, 93);
+  color: white;
+  font-weight: bold;
+}
+.call-table th,
+.call-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.call-icon {
+  margin-right: 5px;
+}
+
+.connected {
+  color: #28a745;
+  font-weight: bold;
+  
+}
+
+.ringing {
+  color: #3498db;
+}
+
+.abandoned {
+  color: #f39c12;
+}
+
+.active {
+  color: #2ecc71;
+}
+
+.disconnected {
+  color: #e74c3c;
+}
+
+.on-hold {
+  color: #f1c40f;
+  
+}
+
+.queued {
+  color: #9b59b6;
+}
+
+.highlighted-row {
+  border: 2px solid #4CAF50;
+  background-color: rgba(76, 175, 80, 0.1);
+} 

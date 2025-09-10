@@ -1,5 +1,5 @@
 {
-  "name": "chc-dashboard",
+  "name": "chc",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -7,8 +7,17 @@
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
     "@testing-library/user-event": "^13.5.0",
+    "ag-grid-community": "^33.1.1",
+    "ag-grid-enterprise": "^33.1.1",
+    "ag-grid-react": "^33.1.1",
+    "mapbox-gl": "^3.10.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-grid-layout": "^1.5.1",
+    "react-icons": "^5.5.0",
+    "react-map-gl": "^5.3.21",
+    "react-resizable": "^3.0.5",
+    "react-router-dom": "^7.2.0",
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },

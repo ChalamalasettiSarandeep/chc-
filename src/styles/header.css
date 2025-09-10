@@ -1,0 +1,58 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #131722;
+    color: white;
+    flex-direction: row;
+    width: 100%;
+   
+   
+  }
+  
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .header-logo {
+    width: 100px; 
+    height: auto; 
+}
+  .header-center h3 {
+    font-size: 18px;
+  }
+  
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .header-right button {
+    background-color: #2a2e3d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  .header-right select {
+    background-color:#717ba0 ;
+    color: white;
+    border:none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: medium;
+    margin-left: 15px;
+  }
+  
+  .user-profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-left: 20px;
+    cursor: pointer;
+  }
+  
